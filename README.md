@@ -38,9 +38,6 @@ This project implements a real-time, multimodal voice assistant using the Google
 
 Create a `.env` file in the `server/` directory and add your Google Maps API key:
 
-```
-GOOGLE_MAPS_API_KEY="YOUR_API_KEY_HERE"
-```
 
 ### 2. Install Dependencies
 
